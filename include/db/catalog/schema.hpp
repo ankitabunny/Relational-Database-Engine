@@ -73,4 +73,7 @@ namespace db {
             // Provides efficient column lookup.
             std::unordered_map<std::string, size_t> name_to_idx_;
     };
+
+    // Converts a string to lowercase for case-insensitive identifier handling.
+    std::string ToLower(std::string s);
 }
